@@ -3,8 +3,8 @@
 This repository hosts the privacy policy for the Attention Trainer Chrome extension.
 
 ## 🔗 Live URL
-- **Privacy Policy**: https://[username].github.io/attention-trainer-privacy/privacy-policy.html
-- **Direct Link**: https://[username].github.io/attention-trainer-privacy/
+- **Privacy Policy**: https://xyerophyte.github.io/attention-trainer-extension-privacy/privacy-policy.html
+- **Direct Link**: https://xyerophyte.github.io/attention-trainer-extension-privacy/
 
 ## 📄 About
 This privacy policy is required for Chrome Web Store submission and explains how the Attention Trainer extension handles user data.
